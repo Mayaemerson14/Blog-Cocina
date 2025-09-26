@@ -1,0 +1,60 @@
+<!DOCTYPE html> <!-- Declaración del tipo de documento HTML5 -->
+<html lang="es"> <!-- Documento en idioma español -->
+<head>
+    <meta charset="UTF-8"> <!-- Configuración de caracteres (UTF-8 para tildes y ñ) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adaptación a móviles -->
+    <title>Menú</title> <!-- Título de la pestaña -->
+    <link rel="stylesheet" href="menu.css"> <!-- Vinculación con la hoja de estilos externa -->
+</head>
+<body>
+    <!-- Encabezado con título y navegación -->
+    <header>
+        <h1>MIRA Y ANTOJATE</h1> <!-- Título principal -->
+        <nav> <!-- Menú de navegación -->
+            <ul>
+                <li><a href="index.html">Inicio</a></li> <!-- Enlace a página principal -->
+                <li><a href="Nosotros.html">Nosotros</a></li> <!-- Enlace a página "Nosotros" -->
+                <li><a href="Contacto.html">Contacto</a></li> <!-- Enlace a página de contacto -->
+                <li><a href="menu.html">Menú</a></li> <!-- Enlace a la página del menú -->
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección en forma de cuadrícula para mostrar los platos -->
+        <section class="menu-grid">
+            
+            <!-- Cada plato es un "article" con nombre, imagen y botón -->
+            <article class="plato">
+                <h3>Bandeja Paisa</h3> <!-- Nombre del plato -->
+                <img src="bandeja.jpg" alt="Bandeja Paisa"> <!-- Imagen representativa -->
+                <button>Click aquí</button> <!-- Botón para más interacción -->
+            </article>
+
+            <article class="plato">
+                <h3>Ajiaco</h3>
+                <img src="ajiaco.jpeg" alt="Ajiaco">
+                <button>Click aquí</button>
+            </article>
+
+            <article class="plato">
+                <h3>Arepa Rellena</h3>
+                <img src="arepa.jpeg" alt="Arepa Rellena">
+                <button>Click aquí</button>
+            </article>
+
+            <article class="plato">
+                <h3>Sancocho</h3>
+                <img src="sancocho.jpeg" alt="Sancocho">
+                <button>Click aquí</button>
+            </article>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2025 Mi Restaurante Colombiano</p> <!-- Derechos de autor -->
+    </footer>
+</body>
+</html>

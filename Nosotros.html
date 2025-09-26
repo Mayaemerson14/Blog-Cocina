@@ -1,0 +1,80 @@
+<!DOCTYPE html> <!-- Declaración del tipo de documento, indica que es HTML5 -->
+<html lang="es"> <!-- El idioma principal del contenido de la página es español -->
+<head>
+    <meta charset="UTF-8"> <!-- Configura la codificación de caracteres (UTF-8 permite tildes, eñes, emojis, etc.) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace que la web sea responsive (se adapte a móviles y pantallas pequeñas) -->
+    <title>Nosotros</title> <!-- Título de la pestaña del navegador -->
+    <link rel="stylesheet" href="Nosotros.css"> <!-- Enlace al archivo CSS externo para los estilos -->
+</head>
+<body>
+    <!-- Encabezado principal de la página -->
+    <header>
+        <h1>CONOCE MÁS SOBRE NOSOTROS</h1> <!-- Título destacado de la página -->
+        <nav> <!-- Menú de navegación -->
+            <ul>
+                <li><a href="index.html">Inicio</a></li> <!-- Enlace a la página principal -->
+                <li><a href="Nosotros.html">Nosotros</a></li> <!-- Enlace a la página actual -->
+                <li><a href="Contacto.html">Contacto</a></li> <!-- Enlace a la sección de contacto -->
+                <li><a href="menu.html">Menú</a></li> <!-- Enlace a la carta de platos -->
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main>
+        <!-- Sección: Historia del restaurante -->
+        <section class="historia">
+            <h2>Nuestra Historia</h2>
+            <p>
+                Nacimos con un sueño: compartir el auténtico sabor colombiano con el mundo. 
+                Empezamos como un pequeño local familiar y hoy nos enorgullece ser un espacio 
+                donde la tradición y la innovación se encuentran en cada plato.
+            </p>
+        </section>
+
+        <!-- Sección: Misión y valores del restaurante -->
+        <section class="mision-valores">
+            <h2>Misión y Valores</h2>
+            <div class="grid"> <!-- Contenedor en formato de cuadrícula (se puede organizar con CSS Grid/Flexbox) -->
+                <article>
+                    <h3>🍴 Misión</h3>
+                    <p>Ofrecer experiencias gastronómicas únicas que resalten lo mejor de la cocina colombiana.</p>
+                </article>
+                <article>
+                    <h3>❤️ Valores</h3>
+                    <ul>
+                        <li>Pasión por la cocina</li>
+                        <li>Respeto por la tradición</li>
+                        <li>Compromiso con la calidad</li>
+                        <li>Hospitalidad con cada cliente</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección: Equipo de trabajo -->
+        <section class="equipo">
+            <h2>Conoce a nuestro equipo</h2>
+            <div class="grid"> <!-- Contenedor de varias figuras con imágenes -->
+                <figure>
+                    <img src="chef1.jpeg" alt="Chef principal"> <!-- Imagen del chef -->
+                    <figcaption>Juan Pérez – Chef Principal</figcaption> <!-- Texto descriptivo debajo de la imagen -->
+                </figure>
+                <figure>
+                    <img src="chefmujer.jpg" alt="Fundadora"> <!-- Imagen de la fundadora -->
+                    <figcaption>María Gómez – Fundadora</figcaption>
+                </figure>
+                <figure>
+                    <img src="equipochefs.jpeg" alt="Equipo del restaurante"> <!-- Imagen de todo el equipo -->
+                    <figcaption>Nuestro equipo – Siempre listos para atenderte</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2025 Mi Restaurante Colombiano</p> <!-- Derechos de autor -->
+    </footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html> <!-- Declaración del tipo de documento HTML5 -->
+<html lang="es"> <!-- Inicio del documento con idioma en español -->
+<head>
+    <meta charset="UTF-8"> <!-- Configuración de caracteres (UTF-8 para ñ, tildes, etc.) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ajusta la web a pantallas móviles -->
+    <title>Contacto</title> <!-- Título que aparece en la pestaña del navegador -->
+    <link rel="stylesheet" href="Contacto.css"> <!-- Enlace al archivo CSS externo -->
+</head>
+<body>
+    <!-- Encabezado principal con navegación -->
+    <header>
+        <h1>CONTÁCTANOS</h1> <!-- Título principal de la página -->
+        <nav> <!-- Menú de navegación -->
+            <ul>
+                <li><a href="index.html">Inicio</a></li> <!-- Enlace a la página principal -->
+                <li><a href="Nosotros.html">Nosotros</a></li> <!-- Enlace a la página "Nosotros" -->
+                <li><a href="Contacto.html">Contacto</a></li> <!-- Enlace a la página de contacto -->
+                <li><a href="menu.html">Menú</a></li> <!-- Enlace a la página del menú -->
+            </ul>
+        </nav>
+    </header>
+
+    <main> <!-- Contenido principal de la página -->
+
+        <!-- Sección con la información de contacto -->
+        <section class="info-contacto">
+            <h2>Información de Contacto</h2>
+            <p><strong>Dirección:</strong> Calle 123 #45-67, Medellín, Colombia</p> <!-- Dirección -->
+            <p><strong>Teléfono:</strong> +57 300 123 4567</p> <!-- Teléfono -->
+            <p><strong>Email:</strong> contacto@misaborescolombianos.com</p> <!-- Correo -->
+            <p><strong>Horario:</strong> Lunes a Domingo - 10:00 am a 9:00 pm</p> <!-- Horario -->
+        </section>
+
+        <!-- Sección con un mapa embebido de Google Maps -->
+        <!-- Sección con un botón que abre Google Maps -->
+        <section class="mapa">
+            <h2>Encuéntranos</h2>
+            <div>
+                <a href="https://maps.app.goo.gl/cxGEUVuJuzfGNCr4A" target="_blank">
+                    <button type="button">Ver en Google Maps</button>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- Sección con un formulario de contacto -->
+        <section class="formulario">
+            <h2>Escríbenos</h2>
+            <form action="#" method="post"> <!-- Formulario (por ahora no envía datos a un servidor) -->
+                <label for="nombre">Nombre:</label> <!-- Etiqueta para el campo nombre -->
+                <input type="text" id="nombre" name="nombre" required> <!-- Campo de texto obligatorio -->
+
+                <label for="email">Correo:</label> <!-- Etiqueta para el campo correo -->
+                <input type="email" id="email" name="email" required> <!-- Campo de correo obligatorio -->
+
+                <label for="mensaje">Mensaje:</label> <!-- Etiqueta para el campo mensaje -->
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea> <!-- Área de texto -->
+
+                <button type="submit">Enviar</button> <!-- Botón para enviar el formulario -->
+            </form>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2025 Mi Restaurante Colombiano</p> <!-- Derechos de autor -->
+    </footer>
+</body>
+</html>
